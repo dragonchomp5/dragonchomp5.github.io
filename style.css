@@ -7,10 +7,13 @@
     --brown: #5E2E1E;
     --offWhite: #7D6D54;
     --red: #72362B;
+    --deepRed: #47221b;
     }
-    * {
+    #htmlBody {
         margin: 0;
         padding: 0;
+        /* min-height: 100dvh; */
+        background-color: var(--deepRed);
     }
     .textblock {
         /* grid-area: textbox; */
@@ -32,13 +35,13 @@
         grid-template-areas:
     
         "nav nav nav nav"
-        "info info info landImage"
+        "info info landImage landImage"
         "skills skills educationExperience educationExperience"
         "project1 project2 project2 project3"
         "footer footer footer footer"
 
         ;
-        background-color: black;
+        /* background-color: var(--deepRed); */
         padding: var(--main-padding);
     }
     #skills {
@@ -50,6 +53,9 @@
         /* margin-right: auto;
         margin-left: auto; */
     }
+    #skillsText {
+        padding: 20px;
+    }
     #educationExperience {
         grid-area: educationExperience;
         display: grid;
@@ -58,6 +64,9 @@
         border-radius: var(--main-radius);
         /* margin-right: auto;
         margin-left: auto; */
+    }
+    #educationExperienceText {
+        padding: 20px;
     }
     #info {
         grid-area: info;
@@ -71,46 +80,77 @@
     }
     #infoText {
         margin-left: 20px;
-        margin-top: 90px;
-        margin-bottom: 90px;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+    #emailLogo1 {
+        object-fit: contain;
+        width: 2%;
+        height: auto;
+    }
+    #emailLogo2 {
+        object-fit: contain;
+        width: 1%;
+        height: auto;
+    }
+    #phoneIcon1 {
+        object-fit: contain;
+        width: 2%;
+        height: auto;
+    }
+    #phoneIcon2 {
+        object-fit: contain;
+        width: 1%;
+        height: auto;
     }
     #skillHeader {
         margin-left: 20px;
     }
     #profileImage {
-        width: 250px;
-        height: 260px;
+        object-fit: contain;
+        width: 30%;
+        height: auto;
     }
     #landscape {
-        width: 400px;
-        height: 260px;
+        object-fit: contain;
+        width: 55%;
+        height: auto;
     }
     #landscape1 {
-        width: 400px;
-        height: 260px;
+        object-fit: contain;
+        width: 75%;
+        height: auto;
         margin-left: auto;
         margin-right: auto;
-        margin-top: -70px;
+        /* margin-top: -70px; */
     }
     #landscape2 {
-        width: 400px;
-        height: 260px;
+        object-fit: contain;
+        width: 75%;
+        height: auto;
         margin-left: auto;
         margin-right: auto;
-        margin-top: -70px;
+        /* margin-top: -70px; */
     }
     #landscape3 {
-        width: 400px;
-        height: 260px;
+        object-fit: contain;
+        width: 75%;
+        height: auto;
         margin-left: auto;
         margin-right: auto;
-        margin-top: -70px;
+        /* margin-top: -70px; */
     }
     #landImage {
         grid-area: landImage;
+        display: flex;
         padding: var(--main-padding);
         background-color: var(--red);
         border-radius: var(--main-radius);
+    }
+    #landscapeText {
+        margin-left: 20px;
+        margin-top: auto;
+        margin-bottom: auto;
     }
     #nav {
         background-color: var(--offWhite);
@@ -142,6 +182,9 @@
         border-radius: var(--main-radius);
         padding: var(--main-padding);
     }
+    .projectTexts {
+        padding: var(--main-padding);
+    }
     #footer {
         grid-area: footer;
         display: flex;
@@ -153,13 +196,20 @@
         display: inline;
     }
     #logo {
+        object-fit: contain;
         display: block;
-        width: 140px;
-        height: 140px;
-        margin-left: 80%;
+        position: absolute;
+        width: 8%;
+        height: auto;
+        /* margin-left: 80%; */
+        right: 20px;
     }
     #hiddenMenu {
         display: none;
+    }
+    .menuLinks {
+        text-decoration: none;
+        color: var(--white);
     }
     .next {
         display: none;
