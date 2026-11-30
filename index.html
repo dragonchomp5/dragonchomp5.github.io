@@ -3,53 +3,58 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="stylesheet.css" rel="stylesheet" />
     <title>Ryan Stachowski</title>
 </head>
 <body id="htmlBody">
-    <div class="container">
-        <div id="nav">
-            <nav id="menu">
-             Menu
-            </nav>
-            <div id="hiddenMenu">
-                <nav>
-                    <!-- <ul> -->
-                        <a class="menuLinks" href="#info">Info</a> <br>
-                        <a class="menuLinks" href="#skills">Skills</a> <br>
-                        <a class="menuLinks" href="#educationExperience">Education/Experience</a> <br>
-                        <a class="menuLinks" href="#project1">Project 1</a> <br>
-                        <a class="menuLinks" href="#project2">Project 2</a> <br>
-                        <a class="menuLinks" href="#project3">Project 3</a> <br>
-                        <a class="menuLinks" href="#footer">Footer</a>
-                    <!-- </ul> -->
-                </nav>
+    <div class="container-fluid text-white">
+        <div id="nav" class="row">
+            <div class="col">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon">Menu</span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <nav class="navbar-nav ms-auto">
+                        <!-- <ul> -->
+                            <a class="menuLinks text-white" href="#info">Info</a> <br>
+                            <a class="menuLinks text-white" href="#skills">Skills</a> <br>
+                            <a class="menuLinks text-white" href="#educationExperience">Education/Experience</a> <br>
+                            <a class="menuLinks text-white" href="#project1">Project 1</a> <br>
+                            <a class="menuLinks text-white" href="#project2">Project 2</a> <br>
+                            <a class="menuLinks text-white" href="#project3">Project 3</a> <br>
+                            <a class="menuLinks text-white" href="#footer">Footer</a>
+                        <!-- </ul> -->
+                    </nav>
+                </div>
             </div>
         </div>
-        <div id="info">
-            <img id="profileImage" src="images\Profile.jpg" alt="Profile Picture">
-            <div id="infoText">
-                Ryan James Stachowski <br>
-                Programer Extrodinair <br>
-                <img id="emailLogo1" src="images\emailLogo.png" alt="Email Logo"> 
-                rjstacho@svsu.edu <br>
-                <img id="phoneIcon1" src="images\phoneIcon.png" alt="Phone Icon">
-                +1(800)RJS-CALL*
+        <div id="info" class="row">
+            <div class="col-6 d-flex">
+                <img id="profileImage" src="images\Profile.jpg" alt="Profile Picture">
+                <div class="infoText">
+                    Ryan James Stachowski <br>
+                    Programer Extrodinair <br>
+                    <img id="emailLogo1" src="images\emailLogo.png" alt="Email Logo"> 
+                    rjstacho@svsu.edu <br>
+                    <img id="phoneIcon1" src="images\phoneIcon.png" alt="Phone Icon">
+                    +1(800)RJS-CALL*
+                </div>
+            </div>
+            <div id="landImage" class="col d-none d-md-flex">
+                <img id="landscape" src="images\landscapeImage.jpg" alt="Beautiful Landscape">
+                <div class="infoText">
+                    Proof that I've climbed a mountain to see the inside of a cloud <br>
+                    True Story. Picture is from lower on the mountain after the clouds had blown away
+                </div>
             </div>
         </div>
-        <div id="landImage">
-            <img id="landscape" src="images\landscapeImage.jpg" alt="Beautiful Landscape">
-            <div id="landscapeText">
-                Proof that I've climbed a mountain to see the inside of a cloud <br>
-                True Story. Picture is from lower on the mountain after the clouds had blown away
-            </div>
-        </div>
-        <!-- <div class ="textblock"> -->
-            <div id="skills">
+        <div class ="row">
+            <div id="skills" class="col bodyClass">
                 <h1 id="skillHeader">
                     Skills
                 </h1>
-                <ul id="skillsText">
+                <ul class="textForBody">
                     <li>Programing - in any languages because im that cool</li>
                     <li>Typing - with any keyboard layout because I'm once again just that good</li>
                     <li>HTML5 - because we are currently learning it and that means I'm a professional at it</li>
@@ -80,9 +85,9 @@
                     <li>Space - and those are all of my madeup skills with some actual skills mixed in</li> -->
                 </ul>
             </div>
-            <div id="educationExperience">
+            <div id="educationExperience" class="col bodyClass">
                 <h1>Education/Experience</h1>
-                <ul id="educationExperienceText">
+                <ul class="textForBody">
                     <li>Bachelor Degree in Computer Information Systems From Saginaw Valley State University</li>
                     <li>Graduated from Garber Highschool from the Essexville public schools district</li>
                     <li>I took several classes in CAD in highschool and University</li>
@@ -118,34 +123,40 @@
                 
                 
             </div>
-        <!-- </div> -->
-        <!-- <div class="projects"> -->
-            <div class="projects" id="project1">
-                <h2>Project 1</h2>
-                <img id="landscape1" src="images\landscapeImage.jpg" alt="Beautiful Landscape1">
+        </div>
+        <div class="row projectGroup">
+            <div class="projects col card show text-white project1Swap2" id="project1">
+                <h2 class="card-title">Project 1</h2>
+                <img class="landscapes mx-auto d-block" src="images\landscapeImage.jpg" alt="Beautiful Landscape1">
                 <p class="projectTexts">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis efficitur velit et dui euismod ornare. Vestibulum sit amet faucibus dolor, non venenatis nibh. Phasellus sit amet enim sed metus consequat porttitor vitae in risus. Praesent vel condimentum neque. Sed et ligula tincidunt, imperdiet arcu a, pretium ipsum. Donec urna lectus, vestibulum et viverra id, aliquet sit amet est. Nunc in libero ipsum. Integer nec sapien sem. Vivamus consectetur ac nisl quis finibus. In est nibh, ullamcorper at vehicula vitae, dictum ac ante. Sed venenatis ipsum eu mi iaculis laoreet. Aliquam sit amet dui dictum, varius nulla quis, mattis velit. Nunc viverra turpis diam, eget rhoncus risus scelerisque quis. Nam ac urna a est cursus placerat.
                 </p>
-                <span class="next" id="next1">Next</span>
+                <div class="text-center d-block d-md-none">
+                    <a id="next1" href="#project2" class="btn text-white" data-bs-toggle="collapse" data-bs-target=".project1Swap2">Next</a>
+                </div>
             </div>
-            <div class="projects" id="project2">
-                <h2>Project 2</h2>
-                <img id="landscape2" src="images\landscapeImage2.jpg" alt="Beautiful Landscape2">
+            <div class="projects col collapse d-md-block card text-white project1Swap2 project2Swap3" id="project2">
+                <h2 class="card-title">Project 2</h2>
+                <img class="landscapes mx-auto d-block" src="images\landscapeImage2.jpg" alt="Beautiful Landscape2">
                 <p class="projectTexts">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis efficitur velit et dui euismod ornare. Vestibulum sit amet faucibus dolor, non venenatis nibh. Phasellus sit amet enim sed metus consequat porttitor vitae in risus. Praesent vel condimentum neque. Sed et ligula tincidunt, imperdiet arcu a, pretium ipsum. Donec urna lectus, vestibulum et viverra id, aliquet sit amet est. Nunc in libero ipsum. Integer nec sapien sem. Vivamus consectetur ac nisl quis finibus. In est nibh, ullamcorper at vehicula vitae, dictum ac ante. Sed venenatis ipsum eu mi iaculis laoreet. Aliquam sit amet dui dictum, varius nulla quis, mattis velit. Nunc viverra turpis diam, eget rhoncus risus scelerisque quis. Nam ac urna a est cursus placerat.
                 </p>
-                <span class="back" id="back1">Back</span>
-                <span class="next" id="next2">Next</span>
+                <div class="text-center d-block d-md-none">
+                    <a id="back1" href="#project1" class="btn text-white" data-bs-toggle="collapse" data-bs-target=".project1Swap2">Back</a>
+                    <a id="next2" href="#project3" class="btn text-white" data-bs-toggle="collapse" data-bs-target=".project2Swap3">Next</a>
+                </div>
             </div>
-            <div class="projects" id="project3">
-                <h2>Project 3</h2>
-                <img id="landscape3" src="images\landscapeImage3.jpg" alt="Beautiful Landscape3">
+            <div class="projects col collapse d-md-block card text-white project2Swap3" id="project3">
+                <h2 class="card-title">Project 3</h2>
+                <img class="landscapes mx-auto d-block" src="images\landscapeImage3.jpg" alt="Beautiful Landscape3">
                 <p class="projectTexts">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis efficitur velit et dui euismod ornare. Vestibulum sit amet faucibus dolor, non venenatis nibh. Phasellus sit amet enim sed metus consequat porttitor vitae in risus. Praesent vel condimentum neque. Sed et ligula tincidunt, imperdiet arcu a, pretium ipsum. Donec urna lectus, vestibulum et viverra id, aliquet sit amet est. Nunc in libero ipsum. Integer nec sapien sem. Vivamus consectetur ac nisl quis finibus. In est nibh, ullamcorper at vehicula vitae, dictum ac ante. Sed venenatis ipsum eu mi iaculis laoreet. Aliquam sit amet dui dictum, varius nulla quis, mattis velit. Nunc viverra turpis diam, eget rhoncus risus scelerisque quis. Nam ac urna a est cursus placerat.
                 </p>
-                <span class="back" id="back2">Back</span>
+                <div class="text-center d-block d-md-none">
+                    <a id="back2" href="#project2" class="btn text-white" data-bs-toggle="collapse" data-bs-target=".project2Swap3">Back</a>
+                </div>
             </div>
-        <!-- </div> -->
+        </div>
         <div id="footer">
             <footer id="footerText">
                 <h3>Contact Information</h3>
@@ -157,11 +168,218 @@
                     * - Is not a real number
                 </p>
             </footer>
-            <img id="logo" src="images\Profile.jpg" alt="A Logo">
+            <img id="logo" class="d-none d-md-block" src="images\Profile.jpg" alt="A Logo">
         </div>
     </div>
-    <script src="javascript.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+<!-- <style>
+    :root {
+    --main-radius: 10px;
+    --main-padding: 10px;
+    --blue: #2E4F4B;
+    --white: white;
+    --black: #403221;
+    --brown: #5E2E1E;
+    --offWhite: #7D6D54;
+    --red: #72362B;
+    --deepRed: #47221b;
+    }
+    #htmlBody {
+        margin: 0;
+        padding: 0;
+        /* min-height: 100dvh; */
+        background-color: var(--deepRed);
+    }
+    #nav {
+        background-color: var(--offWhite);
+        /* grid-area: nav; */
+        text-align: right;
+        padding: var(--main-padding);
+        margin: 1px;
+        border-radius: var(--main-radius);
+        margin-top: 5px;
+    }
+    .menuLinks {
+        text-decoration: none;
+        /* color: var(--white); */
+    }
+    /* .navbar-toggler-icon {
+        color: var(--white);
+    } */
+    #info {
+        /* grid-area: info; */
+        /* display: flex; */
+        background-color: var(--red);
+        /* width: 98%; */
+        padding: var(--main-padding);
+        /* margin-right: auto;
+        margin-left: auto; */
+        border-radius: var(--main-radius);
+        /* color: var(--white); */
+        margin: 1px;
+        margin-top: 5px;
+    }
+    .infoText {
+        margin-left: 20px;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+    #profileImage {
+        object-fit: contain;
+        width: 30%;
+        height: auto;
+    }
+    #emailLogo1 {
+        object-fit: contain;
+        width: 2%;
+        height: auto;
+    }
+    #emailLogo2 {
+        object-fit: contain;
+        width: 1%;
+        height: auto;
+    }
+    #phoneIcon1 {
+        object-fit: contain;
+        width: 2%;
+        height: auto;
+    }
+    #phoneIcon2 {
+        object-fit: contain;
+        width: 1%;
+        height: auto;
+    }
+    #landscape {
+        object-fit: contain;
+        width: 55%;
+        height: auto;
+    }
+    #skills {
+        /* grid-area: skills; */
+        display: grid;
+        background-color: var(--black);
+        border-radius: var(--main-radius);
+        padding: 20px;
+        /* margin-right: auto;
+        margin-left: auto; */
+    }
+    .textForBody {
+        padding: 20px;
+    }
+    #educationExperience {
+        /* grid-area: educationExperience; */
+        display: grid;
+        background-color: var(--black);
+        padding: 20px;
+        border-radius: var(--main-radius);
+        /* margin-right: auto;
+        margin-left: auto; */
+    }
+    .bodyClass {
+        margin: 5px;
+    }
+    .landscapes {
+        /* object-fit: contain; */
+        width: 75%;
+        /* height: auto; */
+        /* margin-left: auto;
+        margin-right: auto; */
+        /* margin-top: -70px; */
+    }
+    .projects {
+        background-color: var(--brown);
+        border-radius: var(--main-radius);
+        padding: var(--main-padding);
+        margin: 5px;
+    }
+    .projectTexts {
+        padding: var(--main-padding);
+    }
+    #footer {
+        /* grid-area: footer; */
+        display: flex;
+        background-color: var(--blue);
+        padding: var(--main-padding);
+        border-radius: var(--main-radius);
+    }
+    #footerText {
+        display: inline;
+    }
+    #logo {
+        object-fit: contain;
+        display: block;
+        position: absolute;
+        width: 8%;
+        height: auto;
+        /* margin-left: 80%; */
+        right: 20px;
+    }
+    @media only screen and (max-width: 800px) {
+        #profileImage {
+            object-fit: contain;
+            width: 80%;
+            height: auto;
+        }
+        #emailLogo1 {
+            object-fit: contain;
+            width: 20%;
+            height: auto;
+        }
+        #emailLogo2 {
+            object-fit: contain;
+            width: 10%;
+            height: auto;
+        }
+        #phoneIcon1 {
+            object-fit: contain;
+            width: 20%;
+            height: auto;
+        }
+        #phoneIcon2 {
+            object-fit: contain;
+            width: 10%;
+            height: auto;
+        }
+        .projectGroup .collapsing {
+            transition: none;
+        } -->
+    /* .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: 0.2fr 1.2fr 1fr 1fr 1fr 0.5fr;
+        gap: 0.5rem;
+
+        grid-template-areas:
+    
+        "nav"
+        "info"
+        "skills"
+        "educationExperience"
+        "project1"
+        "footer"
+
+        ;
+    }
+    #project2 {
+        display: none;
+    }
+    #project3 {
+        display: none;
+    }
+    #landImage {
+        display: none;
+    }
+    #logo {
+        display: none;
+    }
+    .next {
+        display: flex;
+    }
+    .back {
+        display: flex;
+    } */
+    <!-- }
+</style> -->
 <!-- <style>
         
     .textblock {

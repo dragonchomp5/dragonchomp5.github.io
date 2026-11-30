@@ -1,0 +1,171 @@
+    :root {
+    --main-radius: 10px;
+    --main-padding: 10px;
+    --blue: #2E4F4B;
+    --white: white;
+    --black: #403221;
+    --brown: #5E2E1E;
+    --offWhite: #7D6D54;
+    --red: #72362B;
+    --deepRed: #47221b;
+    }
+    #htmlBody {
+        margin: 0;
+        padding: 0;
+        /* min-height: 100dvh; */
+        background-color: var(--deepRed);
+    }
+    #nav {
+        background-color: var(--offWhite);
+        /* grid-area: nav; */
+        text-align: right;
+        padding: var(--main-padding);
+        margin: 1px;
+        border-radius: var(--main-radius);
+        margin-top: 5px;
+    }
+    .menuLinks {
+        text-decoration: none;
+        /* color: var(--white); */
+    }
+    /* .navbar-toggler-icon {
+        color: var(--white);
+    } */
+    #info {
+        /* grid-area: info; */
+        /* display: flex; */
+        background-color: var(--red);
+        /* width: 98%; */
+        padding: var(--main-padding);
+        /* margin-right: auto;
+        margin-left: auto; */
+        border-radius: var(--main-radius);
+        /* color: var(--white); */
+        margin: 1px;
+        margin-top: 5px;
+    }
+    .infoText {
+        margin-left: 20px;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+    #profileImage {
+        object-fit: contain;
+        width: 30%;
+        height: auto;
+    }
+    #emailLogo1 {
+        object-fit: contain;
+        width: 2%;
+        height: auto;
+    }
+    #emailLogo2 {
+        object-fit: contain;
+        width: 1%;
+        height: auto;
+    }
+    #phoneIcon1 {
+        object-fit: contain;
+        width: 2%;
+        height: auto;
+    }
+    #phoneIcon2 {
+        object-fit: contain;
+        width: 1%;
+        height: auto;
+    }
+    #landscape {
+        object-fit: contain;
+        width: 55%;
+        height: auto;
+    }
+    #skills {
+        /* grid-area: skills; */
+        display: grid;
+        background-color: var(--black);
+        border-radius: var(--main-radius);
+        padding: 20px;
+        /* margin-right: auto;
+        margin-left: auto; */
+    }
+    .textForBody {
+        padding: 20px;
+    }
+    #educationExperience {
+        /* grid-area: educationExperience; */
+        display: grid;
+        background-color: var(--black);
+        padding: 20px;
+        border-radius: var(--main-radius);
+        /* margin-right: auto;
+        margin-left: auto; */
+    }
+    .bodyClass {
+        margin: 5px;
+    }
+    .landscapes {
+        /* object-fit: contain; */
+        width: 75%;
+        /* height: auto; */
+        /* margin-left: auto;
+        margin-right: auto; */
+        /* margin-top: -70px; */
+    }
+    .projects {
+        background-color: var(--brown);
+        border-radius: var(--main-radius);
+        padding: var(--main-padding);
+        margin: 5px;
+    }
+    .projectTexts {
+        padding: var(--main-padding);
+    }
+    #footer {
+        /* grid-area: footer; */
+        display: flex;
+        background-color: var(--blue);
+        padding: var(--main-padding);
+        border-radius: var(--main-radius);
+    }
+    #footerText {
+        display: inline;
+    }
+    #logo {
+        object-fit: contain;
+        display: block;
+        position: absolute;
+        width: 8%;
+        height: auto;
+        /* margin-left: 80%; */
+        right: 20px;
+    }
+    @media only screen and (max-width: 800px) {
+        #profileImage {
+            object-fit: contain;
+            width: 80%;
+            height: auto;
+        }
+        #emailLogo1 {
+            object-fit: contain;
+            width: 20%;
+            height: auto;
+        }
+        #emailLogo2 {
+            object-fit: contain;
+            width: 10%;
+            height: auto;
+        }
+        #phoneIcon1 {
+            object-fit: contain;
+            width: 20%;
+            height: auto;
+        }
+        #phoneIcon2 {
+            object-fit: contain;
+            width: 10%;
+            height: auto;
+        }
+        .projectGroup .collapsing {
+            transition: none;
+        }
+    }
